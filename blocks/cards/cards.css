@@ -76,7 +76,7 @@
 /* Mobile */
 @media (max-width: 600px) {
   .cards > ul {
-    grid-template-columns: 1fr;
+    grid-template-columns: 3fr;
   }
 
   .cards-card-image img {
