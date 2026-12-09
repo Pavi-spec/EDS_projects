@@ -1,75 +1,73 @@
 
 .cards {
+  margin: 40px 0;
+}
+
+/* Arrange all cards in three columns */
+.cards > ul {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 24px;
-  margin: 35px 0;
-  align-items: stretch;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.cards-item {
+/* Individual card */
+.cards > ul > li {
   display: flex;
   flex-direction: column;
   min-width: 0;
-  height: 100%;
   overflow: hidden;
   background: #ffffff;
-  border: 1px solid #e1e8f0;
-  border-radius: 12px;
-  box-shadow: 0 4px 14px rgba(30, 60, 90, 0.08);
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  border: 1px solid #dce6f1;
+  border-radius: 14px;
+  box-shadow: 0 5px 18px rgba(30, 60, 90, 0.09);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
-.cards-item:hover {
+.cards > ul > li:hover {
   transform: translateY(-5px);
-  box-shadow: 0 9px 22px rgba(30, 60, 90, 0.14);
+  box-shadow: 0 10px 24px rgba(30, 60, 90, 0.15);
 }
 
-.cards-image {
+/* Card image */
+.cards-card-image {
   width: 100%;
   overflow: hidden;
 }
 
-.cards-image img {
+.cards-card-image img {
   display: block;
   width: 100%;
-  height: 190px;
+  height: 200px;
   object-fit: cover;
 }
 
-.cards-content {
+/* Card content */
+.cards-card-body {
   padding: 20px;
   flex: 1;
 }
 
-.cards-title {
-  font-size: 19px;
+.cards-card-body p:first-child {
+  font-size: 21px;
   font-weight: 700;
   color: #183b62;
   line-height: 1.4;
-  margin-bottom: 10px;
+  margin: 0 0 10px;
 }
 
-.cards-content p {
+.cards-card-body p:not(:first-child) {
   font-size: 15px;
-  color: #64748b;
   line-height: 1.7;
+  color: #64748b;
   margin: 8px 0;
-}
-
-.cards-content a {
-  color: #245b91;
-  font-weight: 600;
-  text-decoration: none;
-}
-
-.cards-content a:hover {
-  text-decoration: underline;
 }
 
 /* Tablet */
 @media (max-width: 900px) {
-  .cards {
+  .cards > ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 18px;
   }
@@ -77,12 +75,11 @@
 
 /* Mobile */
 @media (max-width: 600px) {
-  .cards {
+  .cards > ul {
     grid-template-columns: 1fr;
-    gap: 18px;
   }
 
-  .cards-image img {
-    height: 210px;
+  .cards-card-image img {
+    height: 220px;
   }
 }
