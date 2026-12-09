@@ -1,23 +1,23 @@
 
 .banner {
-  background: linear-gradient(135deg, #eaf2fb, #f5f8fc);
-  padding: 36px;
-  margin: 32px 0;
+  background: linear-gradient(135deg, #eaf3ff, #f7faff);
+  border: 1px solid #d6e5f5;
   border-radius: 16px;
-  overflow: hidden;
+  padding: 38px 32px;
+  margin: 32px 0;
   text-align: center;
-  border: 1px solid #dce7f3;
+  overflow: hidden;
 }
 
-.banner-title {
-  font-size: clamp(28px, 4vw, 42px);
+.banner-title p {
+  font-size: clamp(28px, 4vw, 40px);
   font-weight: 700;
   color: #183b62;
   line-height: 1.2;
-  margin-bottom: 12px;
+  margin: 0 0 14px;
 }
 
-.banner-description {
+.banner-description p {
   max-width: 650px;
   margin: 0 auto 22px;
   color: #52677e;
@@ -26,8 +26,8 @@
 }
 
 .banner-image {
-  margin: 24px auto 20px;
-  max-width: 1100px;
+  max-width: 1000px;
+  margin: 24px auto;
 }
 
 .banner-image img {
@@ -39,17 +39,18 @@
 }
 
 .banner-action {
-  margin-top: 20px;
+  margin-top: 24px;
 }
 
 .banner-action a {
   display: inline-block;
-  padding: 13px 28px;
   background: #245b91;
   color: #ffffff;
-  border-radius: 7px;
-  text-decoration: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  font-size: 16px;
   font-weight: 600;
+  text-decoration: none;
   transition: background 0.2s ease;
 }
 
@@ -59,14 +60,14 @@
 
 @media (max-width: 600px) {
   .banner {
-    padding: 22px 16px;
+    padding: 24px 16px;
   }
 
   .banner-image img {
     height: 210px;
   }
 
-  .banner-description {
+  .banner-description p {
     font-size: 15px;
   }
 }
